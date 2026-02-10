@@ -466,13 +466,6 @@
     <th>Additional information</th>
   </tr>
   <tr>
-    <td>Canada</td>
-    <td>❓ Unknown  </td>
-    <td>❓ Unknown  </td>
-    <td>❓ Unknown  </td>
-    <td>❓ Unknown  </td>
-  </tr>
-  <tr>
     <td>Switzerland</td>
     <td>❓ Unknown  </td>
     <td>❓ Unknown  </td>
@@ -485,5 +478,65 @@
     <td>❓ Unknown  </td>
     <td>❓ Unknown  </td>
     <td>❓ Unknown  </td>
+  </tr>
+</table>
+
+### Canada 
+
+Canada has accessibility laws at both the federal (nation-wide) and provincial/territorial levels. 
+
+The Accessible Canada Act (ACA) includes:
+* Demands statement: ✔️ Yes
+* Monitoring agencies: 
+    * Accessibility Commissioner (Government of Canada, parliamentary entities, banks, employment and non-passenger built environment for organizations in the federal transportation network, broadcasting sector, and telecommunications sector)
+    * Canadian Radio-television and Telecommunications Commission 
+    * Canadian Transportation Agency
+* Reporting tools: 
+    * Progress reports and accessibility plans must be published on the digital platform of the organization, printed copies must be displayed in the reception area or entrances of buildings.
+    * Reporting accessibility barriers is done through the agency or organization where the barrier was found, or who oversees that sector.
+* Additional information: "The Act applies to the federal government and to organizations that are regulated by the federal government. This includes government departments and private businesses that work in certain areas like banks, airlines and phone companies." [About the Accessible Canada Act](https://www.chrc-ccdp.gc.ca/individuals/accessibility/about-accessible-canada-act)
+
+<table>"
+  <tr>
+    <th>Province</th>
+    <th>Demands statement</th>
+    <th>Monitoring agencies</th>
+    <th>Reporting tools</th>
+    <th>Additional information</th>
+  </tr>
+  <tr>
+    <td>British Columbia</td>
+    <td>✔️ Yes</td>
+    <td>❓ Unknown  </td>
+    <td>❓ Unknown  </td>
+    <td>Organizations impacted by the Accessible British Columbia Act must establish an accessibility committee, make an accessibility plan, and create a tool to receive feedback from the public. The Act applies to public sector organizations. <a href="https://www2.gov.bc.ca/gov/content/governments/about-the-bc-government/initiatives/accessibility/legislation">Accessible B.C. Act</a></td>
+  </tr>
+  <tr>
+    <td>Manitoba</td>
+    <td>✔️ Yes</td>
+    <td><a href="https://accessibilitymb.ca/accessibility/compliance.html">Manitoba Accessibility Compliance Secretariatht</a></td>
+    <td>Email, phone</td>
+    <td>Regulations apply to organizations with at least 50 employees that have one or more employees in Manitoba. Organizations have to publish information on their accessibility, and the secretariat reviews and monitors in case checks are required.</td>
+  </tr>
+  <tr>
+    <td>Newfoundland</td>
+    <td>✔️ Yes</td>
+    <td>❓ Unknown  </td>
+    <td>❓ Unknown  </td>
+    <td>Newfoundland's Accessibility Act applies to public sector organizations and requires them to develop an accessibility plan.</td>
+  </tr>
+    <tr>
+    <td>Nova Scotia</td>
+    <td>✔️ Yes</td>
+    <td>❓ Unknown  </td>
+    <td>❓ Unknown  </td>
+    <td>Nova Scotia's Accessibility Act applies to public sector organizations and requires them to have an accessibility advisory committee and accessibility plan. Plans must be updated every 3 years.</td>
+  </tr>
+    <tr>
+    <td>Ontario</td>
+    <td>✔️ Yes</td>
+    <td>Ontario Ministry for Seniors and Accessibility</td>
+    <td><a href="https://www.ontario.ca/page/completing-your-accessibility-compliance-report#file-report">Links and information for report filing</a></td>
+    <td>Accessibility for Ontarians with Disabilities (AODA) applies to public and private sector organizations, with different levels of requirement for businesses depending on the size of the organization. Organizations with 20 or more employees must file a compliance report every three years, in addition to maintaining an accessibility plan and policy on your organization's website. Regardless of size, all organizations must train their employees on the Ontario Human Rights Code, accessible customer service, and any accessibility requirements related to their job duties or organization.</td>
   </tr>
 </table>
